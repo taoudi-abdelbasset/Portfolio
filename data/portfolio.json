@@ -665,6 +665,79 @@
       ]
     },
     {
+      "id": 16,
+      "score": 90,
+      "title": "Smart Invoice Reader – Multi-Agent Invoice Processing Platform",
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "description": "Full-stack platform where configurable AI agents read invoices and collaborate in shared conversations",
+      "image": "fas fa-file-invoice",
+      "imgBg": "",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://drive.google.com/file/d/1NmcfouiuEnRe6eGisk65JpSkPh1WfH9f/view",
+          "caption": "Multi-agent conversation — @mentions and agent-to-agent handoff"
+        },
+        {
+          "type": "video",
+          "src": "https://drive.google.com/file/d/1J7wjFgF8x_nBjH6bOywmGSiaV4w2jbXo/view",
+          "caption": "Platform walkthrough — uploading an invoice and chatting with the invoice agent"
+        },
+        {
+          "type": "image",
+          "cover": true,
+          "src": "https://drive.google.com/file/d/1esP9TXHt8kc3qLqe-8NGf3WtsbgK3Wu3/view",
+          "caption": "Chat interface with the invoice agent"
+        },
+        {
+          "type": "image",
+          "src": "https://drive.google.com/file/d/1AOgonWN0V8et3SdPrbmTsj0a1EQHKgbr/view",
+          "caption": "Chat interface with the invoice sample"
+        },
+        {
+          "type": "image",
+          "src": "https://drive.google.com/file/d/1go2HQmfAdk9_DYPtIaCR3fnuEnLJKgAt/view",
+          "caption": "Agent management — details, system prompt and attached tools"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Agno",
+        "AI Agents",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Bootstrap",
+        "REST API"
+      ],
+      "fullDescription": "Smart Invoice Reader is a full-stack application for extracting and working with invoice data through AI agents. The FastAPI backend is built on Agno: agents are configurable (role, description, system prompt) and equipped with custom toolkits that self-register into a central tool registry and sync to the database at startup. The React + TypeScript frontend lets users chat with agents, manage them, and attach tools. Conversations can be private or public with a members list, and multiple agents can work in the same conversation, coordinated by a hidden orchestrator that routes @mentions between users and agents.",
+      "features": [
+        "Invoice agent that reads and extracts structured data from uploaded invoices",
+        "Custom Agno toolkits self-registering into a tool registry, synced to the database at startup",
+        "Agent management UI — editable role, description and system prompt, with tools attached per agent",
+        "Private and public conversations with a members list (users and agents)",
+        "Multi-agent conversations with a hidden orchestrator routing @name / @id mentions",
+        "Agent-to-agent task handoff, with the ability to stop a running task",
+        "Authentication with login, registration and user profile",
+        "Reusable React navbar and a chat page with conversation history"
+      ],
+      "githubLink": "https://github.com/taoudi-abdelbasset/smart-invoice-reader",
+      "demoVideo": "",
+      "documentation": "",
+      "teamMembers": [
+        {
+          "name": "Abdelbasset TAOUDI",
+          "role": "Solo Developer",
+          "contact": "abdelbasset.taoudi@gmail.com",
+          "img": ""
+        }
+      ]
+    },
+    {
       "id": 1,
       "title": "RetailVision Analytics - Smart Store Monitoring System",
       "score": 73,
